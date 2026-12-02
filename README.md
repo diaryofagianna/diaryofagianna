@@ -30,6 +30,12 @@ a small project about preserving stories, discovering architecture, and making c
 
 [visit the experience](https://fengtu-yicang.floot.app/) · [github repository](https://github.com/diaryofagianna/fengtu-yicang)
 
+### 02. the little sound archive
+
+a little collection of sounds and moments, gathered and kept as a digital archive.
+
+[github repository](https://github.com/diaryofagianna/thelittlesoundarchive)
+
 ### 03. little ride
 
 a gentle bangkok travel companion for planning days, finding your way around the city, and keeping little memories along the journey.
@@ -38,11 +44,13 @@ an interactive travel planner with itinerary planning, transit maps and route gu
 
 [visit the experience](https://littleride.vercel.app/) · [github repository](https://github.com/diaryofagianna/littleride)
 
-### 02. the little sound archive
+### 04. 九品十三花 — jiupin shisanhua
 
-a little collection of sounds and moments, gathered and kept as a digital archive.
+an interactive digital heritage experience exploring **Jiǔpǐn Shísānhuā (九品十三花)**, a traditional banquet from Dali County in Shaanxi, China.
 
-[github repository](https://github.com/diaryofagianna/thelittlesoundarchive)
+a small project about food culture, local history, and the stories behind a carefully arranged feast — bringing traditional culinary heritage into a visual, multilingual experience.
+
+[github repository](https://github.com/diaryofagianna/jiupin-shisanhua)
 
 more little projects and experiments will find their way here as they grow. ♡
 
