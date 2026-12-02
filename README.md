@@ -30,6 +30,14 @@ a small project about preserving stories, discovering architecture, and making c
 
 [visit the experience](https://fengtu-yicang.floot.app/) · [github repository](https://github.com/diaryofagianna/fengtu-yicang)
 
+### 03. little ride
+
+a gentle bangkok travel companion for planning days, finding your way around the city, and keeping little memories along the journey.
+
+an interactive travel planner with itinerary planning, transit maps and route guidance, budget tracking, bookings, a thai phrasebook, and a personal travel journal.
+
+[visit the experience](https://littleride.vercel.app/) · [github repository](https://github.com/diaryofagianna/littleride)
+
 ### 02. the little sound archive
 
 a little collection of sounds and moments, gathered and kept as a digital archive.
